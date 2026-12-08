@@ -1,7 +1,6 @@
 
 import {
   ArrowUpRight,
-  Award,
   BookOpen,
   BriefcaseBusiness,
   Code2,
@@ -12,20 +11,13 @@ import {
   Phone,
   Users,
 } from 'lucide-react';
+import AwardsSection from './AwardsSection';
 
 const skills = [
   { title: 'Languages', items: ['C++', 'JavaScript', 'C', 'Python'] },
   { title: 'Frameworks', items: ['React.js', 'Node.js'] },
   { title: 'Data & Tools', items: ['MySQL', 'SQL', 'Git', 'Jira', 'PostgreSQL'] },
   { title: 'Core', items: ['Algorithms', 'OOP', 'Problem Solving', 'System Design'] },
-];
-
-const awards = [
-  ['Sep 2025', 'APICTA 2025 — National Nominee', 'Bangladesh'],
-  ['Aug 2025', 'ICT & Innovation Awards — 2nd Runner-Up', 'Ranked 3rd among 300+ participants'],
-  ['Jun 2025', 'SISE Autumn 2025 — 2nd Runner-Up', 'IEEE, UITS'],
-  ['Jul 2025', 'Telecom & Digital Innovation Fair — Top 32', '300+ teams nationwide'],
-  ['Jan 2025', 'GP Accelerator Bootcamp', 'Selected among 450+ teams'],
 ];
 
 export default function HomePage() {
@@ -182,25 +174,7 @@ export default function HomePage() {
         </div>
       </section>
 
-      <section id="awards" className="border-y border-white/10 bg-white/[0.02]">
-        <div className="mx-auto max-w-6xl px-6 py-24">
-          <div className="grid gap-10 lg:grid-cols-[.55fr_1.45fr]">
-            <div>
-              <Award className="h-10 w-10 text-lime-400" />
-              <p className="mt-6 text-xs font-bold uppercase tracking-[0.25em] text-lime-400">05 / Recognition</p>
-              <h2 className="mt-4 text-4xl font-bold">Selected achievements</h2>
-            </div>
-            <div className="divide-y divide-white/10 border-y border-white/10">
-              {awards.map(([date, title, detail]) => (
-                <article key={title} className="grid gap-2 py-5 sm:grid-cols-[100px_1fr]">
-                  <p className="text-sm text-zinc-500">{date}</p>
-                  <div><h3 className="font-bold">{title}</h3><p className="mt-1 text-sm text-zinc-500">{detail}</p></div>
-                </article>
-              ))}
-            </div>
-          </div>
-        </div>
-      </section>
+      <AwardsSection />
 
       <section id="contact" className="mx-auto max-w-6xl px-6 py-24 text-center">
         <Users className="mx-auto h-10 w-10 text-lime-400" />
